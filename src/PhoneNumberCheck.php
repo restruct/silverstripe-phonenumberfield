@@ -31,7 +31,6 @@ class PhoneNumberCheck
         # libphonenumber\PhoneNumberType: the int constant on libphonenumber 8.x, the enum case
         # on 9.x. Compare with `=== PhoneNumberType::MOBILE`, which works on both; typeName
         # below is the same string on both.
-        // public readonly ?int $type = null,
         public readonly int|PhoneNumberType|null $type = null,
         # The constant's name (MOBILE, FIXED_LINE ...), handy in messages and logs.
         public readonly ?string $typeName = null,

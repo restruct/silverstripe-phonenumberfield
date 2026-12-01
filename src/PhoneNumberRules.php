@@ -136,7 +136,6 @@ class PhoneNumberRules
 
         # A loop with strict in_array() rather than array_diff(): array_diff() compares as
         # strings, and libphonenumber 9.x enum cases cannot be cast to string.
-        // return !count(array_diff($types, $mobileLike));
         foreach ($types as $type) {
             if (!in_array($type, $mobileLike, true)) {
                 return false;
@@ -179,7 +178,6 @@ class PhoneNumberRules
 
         # Strict deduplication rather than array_unique(), which compares as strings and
         # cannot cast a libphonenumber 9.x enum case.
-        // return array_values(array_unique($out));
         $unique = [];
         foreach ($out as $type) {
             if (!in_array($type, $unique, true)) {
